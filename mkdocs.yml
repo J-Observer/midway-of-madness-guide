@@ -1,0 +1,6 @@
+site_name: Midway of Madness Unofficial Community Docs
+site_description: Independent, unofficial fan reference and browser tools guide for Dota 2 The Midway of Madness (not affiliated with Valve).
+nav:
+  - Overview: index.md
+  - Boss Clear Highlights: highlights.md
+  - Build Planning: builds.md
